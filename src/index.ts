@@ -1,5 +1,4 @@
-import { setUpGithubWebhook } from "./util/set-up-github-webhook";
-import type { Core } from '@strapi/strapi';
+// import type { Core } from '@strapi/strapi';
 
 export default {
   /**
@@ -17,7 +16,5 @@ export default {
    * This gives you an opportunity to set up your data model,
    * run jobs, or perform some special logic.
    */
-  async bootstrap({ strapi }: { strapi: Core.Strapi }) {
-    await setUpGithubWebhook(strapi);
-  },
+  bootstrap(/* { strapi }: { strapi: Core.Strapi } */) {},
 };
